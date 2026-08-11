@@ -1,0 +1,11 @@
+name = "mo10799_counterexample_lean4web"
+version = "0.1.0"
+defaultTargets = ["MO10799CounterexampleLean4Web"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "MO10799CounterexampleLean4Web"
